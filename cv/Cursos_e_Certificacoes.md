@@ -182,5 +182,5 @@ Inclui Gestão de Riscos (financeiro e não-financeiro), Agentic AI, Process Mod
 
 - A planilha CSV contém apenas itens com status **Learner** (concluídos efetivamente pelo profissional), não duplicatas em formatos alternativos do mesmo conteúdo.
 - Ordenação: **mais recentes primeiro**.
-- Fonte dos dados EY: relatório oficial *EY Learning report* (preservado em [`docs/archive/report.csv`](../docs/archive/report.csv)) — script de processamento em [`docs/archive/process_training_data.py`](../docs/archive/process_training_data.py).
+- Fonte dos dados EY: relatório oficial *EY Learning report* (não publicado neste repositório) — script de processamento em [`docs/archive/process_training_data.py`](../docs/archive/process_training_data.py).
 - Badges digitais (Credly) já estão referenciados no `cv/data/profile.yaml` e renderizados no PDF do currículo.
