@@ -4,11 +4,10 @@ pt:
     monogram: "IL"
     location: "São Paulo, SP"
     phone: "+55 (17) 98191-7954"
-    email: "icaro.vl@outlook.com"
     linkedin: "linkedin.com/in/oleaoicaro"
     github: "github.com/oleaoicaro"
 
-  headline: "Information Security Analyst III no Bradesco | Segurança da Informação · Riscos · Compliance Regulatório | Setor Financeiro — Banking · Seguros · Saúde | CRC ativo 1SP336304"
+  headline: "Information Security Analyst III no Bradesco | Segurança da Informação · Riscos · Compliance Regulatório | Setor Financeiro — Banking · Seguros · Saúde | CRC ativo"
 
   executive_summary: >
     15 anos de trajetória profissional, sendo mais de 7 em gestão de riscos, compliance
@@ -76,7 +75,7 @@ pt:
       level: "Intermediário (B1–B2) — leitura e interpretação de normativos e documentação técnica em inglês; atuação em times multi-fuso (EY/Microsoft)"
 
   certifications:
-    - name: "CRC 1SP336304"
+    - name: "CRC"
       issuer: "Conselho Regional de Contabilidade"
       status: "ativo"
       year: 2019
@@ -195,11 +194,10 @@ en:
     monogram: "IL"
     location: "São Paulo, SP"
     phone: "+55 (17) 98191-7954"
-    email: "icaro.vl@outlook.com"
     linkedin: "linkedin.com/in/oleaoicaro"
     github: "github.com/oleaoicaro"
 
-  headline: "Information Security Analyst III at Bradesco | Information Security · Risk · Regulatory Compliance | Financial Services — Banking · Insurance · Health | Active CRC 1SP336304"
+  headline: "Information Security Analyst III at Bradesco | Information Security · Risk · Regulatory Compliance | Financial Services — Banking · Insurance · Health | Active CRC"
 
   executive_summary: >
     15 years of professional experience, more than 7 of them in risk management,
@@ -267,7 +265,7 @@ en:
       level: "Intermediate (B1–B2) — reading and interpreting regulations and technical documentation in English; engagement with multi-timezone teams (EY/Microsoft)"
 
   certifications:
-    - name: "CRC 1SP336304"
+    - name: "CRC"
       issuer: "Brazilian Accounting Council (CRC)"
       status: "active"
       year: 2019
