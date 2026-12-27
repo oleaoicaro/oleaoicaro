@@ -30,11 +30,10 @@
 | Cargo atual| Consultor Sênior · Risk & Compliance · EY |
 | Localização| São Paulo – SP                            |
 | Modalidade | Remoto ou híbrido                         |
-| E-mail     | icaro.vl@outlook.com                      |
 | Telefone   | (17) 9 8191-7954                          |
 | LinkedIn   | linkedin.com/in/oleaoicaro                |
 | GitHub     | github.com/oleaoicaro                     |
-| CRC        | CRC-SP nº 1SP336304                       |
+| CRC        | CRC-SP                       |
 
 ### 1.2 Formação
 
@@ -54,7 +53,7 @@
 
 ### 1.4 Certificações e registros
 
-- **CRC-SP** 1SP336304 — registro profissional ativo.
+- **CRC-SP** — registro profissional ativo.
 - **EF SET English** — B1 (47/100).
 - **EY Finance Learning** (2022).
 - **Microsoft Power Automate — Business Process Flows.**
