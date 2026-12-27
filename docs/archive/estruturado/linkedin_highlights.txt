@@ -9,28 +9,28 @@
 - Utilisation responsable de Microsoft 365 (M365) Copilot - French version (2026-03-31)
 - Responsible Use of Microsoft 365 (M365) Copilot eLearning (2026-03-31)
 - Responsible Use of Copilot for Microsoft 365 (M365) (2026-03-31)
-- Low Code 101 series - Copilot studio (2026-03-10)
+- AI Now 2.0 - Use GenAI as your Thought Partner – Module 1 (2025-04-07)
 
 ### AML & Financial Crime
 - Lei Anticorrupção (2025-12-22)
-- Lei Anticorrupção (2025-11-26)
 - Lavagem de Dinheiro (2025-08-22)
-- Lavagem de Dinheiro (2025-08-15)
 - Annual Financial Crime Update 2024.1 (Multilanguage) (2025-02-17)
+- Lei Anticorrupção - FY24 (2024-05-06)
+- Lavagem de Dinheiro - FY24 (2024-05-06)
 
 ### Data Protection & InfoSec
-- Annual Data Protection and Information Security Update 2025 (2025-06-26)
 - Annual Data Protection and Information Security Update 2025 (2025-06-23)
-- Data Protection on Engagements – What You Need to Know (2024-09-18)
-- Data Protection on Engagements – What You Need to Know (Multi-language) (2024-09-18)
 - Data Protection on Engagements – What You Need to Know (2024-08-12)
+- Data Protection on Engagements – What You Need to Know (Multi-language) (2024-08-12)
+- Annual Data Protection and Information Security Update FY24 (2024-06-26)
+- Annual Data Protection and Information Security Update FY23 (2023-06-17)
 
 ### Setoriais (Banking · Insurance · Payments)
-- Módulo de RO - Banking e Insurance (2025-10-07)
 - Módulo do RSAC - Banking (2025-04-30)
-- EY Core Consulting - FSO - Brazil - V3 (2025-04-25)
 - Assurance Who We Are for New Hires - Americas 2020 (2025-04-10)
 - Who We Are- Assurance (2025-04-10)
+- Módulo de Gestão de Riscos, Controles Internos, Compliance e Auditoria Interna - Insurance (2024-03-05)
+- Módulo de ESG de Riscos (BrasilSeg) - Insurance (2023-12-13)
 
 ### Técnico & Dados
 - Programa Counseling Excellence - Setting the Foundation - Brasil (2025-12-17)
@@ -40,8 +40,8 @@
 - Power Bi - Básico (2025-11-24)
 
 ### Consulting & Transformation
-- AI Skills for Consulting FY26 - Global Learning Webcast (2026-01-21)
 - Encontro Anual Risk Consulting (2025-12-02)
-- Encontro Anual Risk Consulting (2025-12-02)
-- AI for Consulting - Learning Webcast (2025-06-25)
 - AI for Consulting - Learning Webcast (2025-04-07)
+- Welcome to Consulting - My Consulting Career - update 2022 (2024-08-30)
+- Welcome to Consulting - Going to Market in Consulting - update 2022 (2024-08-30)
+- Welcome to Consulting - Managing Quality & Risk in the Engagement Management Lifecycle - update 2022 (2024-08-30)
