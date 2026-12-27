@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 """
-Script para processar report.csv e criar estruturas organizadas para CV/LinkedIn.
+Script para processar o export local do EY Learning e criar estruturas organizadas para CV/LinkedIn.
+
+O relatório bruto não é versionado neste repositório público. Coloque o arquivo
+de origem ao lado deste script antes de executar.
 
 Transforma o arquivo bruto de treinamentos EY em formatos úteis:
 - Planilha consolidada apenas com informações relevantes
@@ -205,7 +208,7 @@ def generate_readme(output_dir):
     """Generate README with instructions"""
     readme_content = """# Estrutura Organizada de Treinamentos EY
 
-Este diretório contém os dados de treinamentos do `report.csv` organizados em formatos úteis para atualização de CV e LinkedIn.
+Este diretório contém dados de treinamentos EY organizados em formatos úteis para atualização de CV e LinkedIn. O relatório bruto de origem não é publicado neste repositório.
 
 ## Arquivos Gerados
 
@@ -248,6 +251,8 @@ Lista dos treinamentos mais relevantes dos últimos 3 anos, priorizados por cate
    - Setoriais (demonstra conhecimento do setor)
 
 ### Para reprocessar os dados:
+O script `docs/archive/process_training_data.py` espera um export local do EY Learning (não versionado neste repositório público). Coloque o arquivo ao lado do script e execute:
+
 ```bash
 cd docs/archive
 python3 process_training_data.py
@@ -284,10 +289,17 @@ def main():
     input_file = os.path.join(script_dir, 'report.csv')
     output_dir = os.path.join(script_dir, 'estruturado')
 
+    if not os.path.isfile(input_file):
+        raise SystemExit(
+            "Arquivo de origem não encontrado. "
+            "O export bruto do EY Learning não é publicado neste repositório. "
+            "Coloque o arquivo local ao lado deste script e execute novamente."
+        )
+
     # Create output directory
     os.makedirs(output_dir, exist_ok=True)
 
-    print("🔄 Processando report.csv...")
+    print("🔄 Processando export local de treinamentos...")
     trainings = extract_relevant_data(input_file)
     print(f"✅ {len(trainings)} treinamentos extraídos")
 

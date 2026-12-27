@@ -3,3 +3,6 @@ __pycache__/
 *.pyc
 .venv/
 venv/
+
+# Relatório bruto de treinamentos (dado pessoal; não publicar)
+docs/archive/report.csv

@@ -6,7 +6,7 @@
 >
 > Este diretório (`docs/archive/estruturado/`) preserva os **dados brutos pré-processados** do EY Learning report. É insumo do builder, não material de portfólio.
 
-Este diretório contém os dados de treinamentos do `report.csv` organizados em formatos úteis para atualização de CV e LinkedIn.
+Este diretório contém dados de treinamentos EY organizados em formatos úteis para atualização de CV e LinkedIn. O relatório bruto de origem não é publicado neste repositório.
 
 ## Arquivos Gerados
 
@@ -49,6 +49,8 @@ Lista dos treinamentos mais relevantes dos últimos 3 anos, priorizados por cate
    - Setoriais (demonstra conhecimento do setor)
 
 ### Para reprocessar os dados:
+O script `docs/archive/process_training_data.py` espera um export local do EY Learning (não versionado neste repositório público). Coloque o arquivo ao lado do script e execute:
+
 ```bash
 cd docs/archive
 python3 process_training_data.py
